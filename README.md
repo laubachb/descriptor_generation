@@ -16,6 +16,28 @@ Descriptors (also called fingerprints or features) are numerical representations
 
 Machine learning models require numerical input, but atomic structures are complex geometric objects. Descriptors bridge this gap by converting structures into fixed-length feature vectors that preserve important structural information while maintaining the necessary invariances.
 
+### Requirements
+
+### Installation
+
+Install required dependencies:
+
+```bash
+# Core dependencies for most examples
+pip install dscribe ase scikit-learn scikit-matter pymatgen monty numpy scipy
+
+# For QUESTS example (optional)
+pip install quests
+```
+
+**Package versions:**
+- dscribe >= 2.1.0
+- ase >= 3.22.0
+- scikit-learn >= 1.0.0
+- scikit-matter >= 0.2.0
+- quests >= 2024.6.21 (optional, for QUESTS example)
+- scipy >= 1.7.0
+
 ## Available Examples
 
 ### 1. SOAP Descriptors (`soap_example.py`)
@@ -140,15 +162,6 @@ python quests_example.py
 - Diversity metrics (effective dataset size, pairwise distances)
 - Information gap between training and test sets
 
-**Installation:**
-```bash
-pip install quests
-# Or from source:
-git clone https://github.com/dskoda/quests
-cd quests
-pip install .
-```
-
 **References:**
 - [GitHub Repository](https://github.com/dskoda/quests)
 - [Documentation](https://dskoda.github.io/quests/)
@@ -175,28 +188,6 @@ python fps_sampling_example.py
 ```
 
 **Output:** Selected structure subsets at various pruning ratios with diversity metrics.
-
-## Quick Start
-
-### Installation
-
-Install required dependencies:
-
-```bash
-# Core dependencies for most examples
-pip install dscribe ase scikit-learn scikit-matter pymatgen monty numpy scipy
-
-# For QUESTS example (optional)
-pip install quests
-```
-
-**Package versions:**
-- dscribe >= 2.1.0
-- ase >= 3.22.0
-- scikit-learn >= 1.0.0
-- scikit-matter >= 0.2.0
-- quests >= 2024.6.21 (optional, for QUESTS example)
-- scipy >= 1.7.0
 
 ### Basic Usage
 
